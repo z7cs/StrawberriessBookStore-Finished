@@ -1,0 +1,247 @@
+.GIFstyle {
+    display: inline-block;
+    border-color: rgb(163, 125, 147);
+    border-width: 2,5px;
+    border-style: dashed;
+    margin-left: 200px;
+    margin-right: 50px;
+}
+
+.LogoBox1>img{ 
+    float: right;
+    width: 75px;
+    margin-top: -100px;
+}
+
+.LogoBox2>img{ 
+    float: right;
+    width: 75px;
+    margin-top: -100px;
+}
+.BoxPageStore1 >img {
+    width: 300px;
+    border-style: dashed;
+    border-color: rgb(96, 141, 99);
+    text-align: center;
+}
+
+.ImageBoxStore1>img {
+    width: 300px;
+    border-style: dashed;
+    border-color: rgb(96, 141, 99);
+    padding-top: -100px;
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore1>img {
+    display:inline-block;
+    width: 340px;
+    border-style:dashed;
+    border-color:rgb(66, 100, 52);
+}
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore1 {
+    margin-top: -670px;
+    float: inline-end;
+    margin-right: 20px;
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore2>img {
+    display:inline-block;
+    width: 340px;
+    border-style:dashed;
+    border-color:rgb(66, 100, 52);
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore2 {
+    margin-top: -630px;
+    float: inline-end;
+    margin-right: 20px;
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore3>img {
+    display:inline-block;
+    width: 340px;
+    border-style:dashed;
+    border-color:rgb(66, 100, 52);
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore4>img {
+    display:inline-block;
+    width: 340px;
+    border-style:dashed;
+    border-color:rgb(66, 100, 52);
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore3 {
+    margin-top: -630px;
+    float: inline-end;
+    margin-right: 20px;
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore4 {
+    margin-top: -580px;
+    float: inline-end;
+    margin-right: 20px;
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore5>img {
+    display:inline-block;
+    width: 340px;
+    border-style:dashed;
+    border-color:rgb(66, 100, 52);
+}
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore5 {
+    margin-top: -580px;
+    float: inline-end;
+    margin-right: 20px;
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore6>img {
+    display:inline-block;
+    width: 340px;
+    border-style:dashed;
+    border-color:rgb(66, 100, 52);
+}
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore6 {
+    margin-top: -520px;
+    float: inline-end;
+    margin-right: 20px;
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore7>img {
+    display:inline-block;
+    width: 340px;
+    border-style:dashed;
+    border-color:rgb(66, 100, 52);
+}
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore7 {
+    margin-top: -530px;
+    float: inline-end;
+    margin-right: 20px;
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore8>img {
+    display:inline-block;
+    width: 340px;
+    border-style:dashed;
+    border-color:rgb(66, 100, 52);
+}
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore8 {
+    margin-top: -630px;
+    float: inline-end;
+    margin-right: 20px;
+}
+
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore9>img {
+    display:inline-block;
+    width: 340px;
+    border-style:dashed;
+    border-color:rgb(66, 100, 52);
+}
+.InsideBoxPageStore1>.FixingImageInInsideBoxPageStore9 {
+    margin-top: -560px;
+    float: inline-end;
+    margin-right: 20px;
+}
+
+
+.BoxPageStore2 >img {
+    width: 300px;
+    border-style: dashed;
+    border-color: rgb(96, 141, 99);
+    text-align: center;
+}
+
+
+.BoxPageStore3 >img {
+    width: 300px;
+    border-style: dashed;
+    border-color: rgb(96, 141, 99);
+    text-align: center;
+}
+
+.BoxPageStore4 >img {
+    width: 300px;
+    border-style: dashed;
+    border-color: rgb(96, 141, 99);
+    text-align: center;
+}
+
+.BoxPageStore5 >img {
+    width: 300px;
+    border-style: dashed;
+    border-color: rgb(96, 141, 99);
+    text-align: center;
+}
+
+.BoxPageStore6 >img {
+    width: 300px;
+    border-style: dashed;
+    border-color: rgb(96, 141, 99);
+    text-align: center;
+}
+
+.BoxPageStore7 >img {
+    width: 300px;
+    border-style: dashed;
+    border-color: rgb(96, 141, 99);
+    text-align: center;
+}
+
+.BoxPageStore8 >img {
+    width: 300px;
+    border-style: dashed;
+    border-color: rgb(96, 141, 99);
+    text-align: center;
+}
+
+.BoxPageStore9 >img {
+    width: 300px;
+    border-style: dashed;
+    border-color: rgb(96, 141, 99);
+    text-align: center;
+}
+
+.InsideBoxPageStore2>img {
+    display:inline-block;
+    margin-top: -170px;
+    width: 500px;
+    border-style:dashed;
+    border-color:rgb(66, 100, 52);
+}
+
+.InsidePayBookStorePage1>.FillingForms2>.FixingImageInInsidePayBoxPageStore1>img {
+    width: 350px;
+    border-style:dashed;
+    border-color: rgb(66, 100, 52);
+}
+
+.PayedInformationBox1>.FixingImageInPayedInformationBox1>img {
+    width: 120px;
+}
+
+.InsidePayBookStorePage1>.FillingForms2>.FixingImageInInsidePayBoxPageStore2>img {
+    width: 350px;
+    border-style:dashed;
+    border-color: rgb(66, 100, 52);
+}
+
+.PayedInformationBox1>.FixingImageInPayedInformationBox2>img {
+    width: 120px;
+}
+
+.PayedInformationBox1>.FixingImageInPayedInformationBox1 {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.PayedInformationBox1>a{
+    padding-top: -10px;
+}
+
+.PayedInformationBox1>.FixingAdressButtonInPayedInformationBox1 {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 15px;
+}

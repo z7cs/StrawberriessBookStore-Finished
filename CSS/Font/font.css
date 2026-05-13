@@ -1,0 +1,287 @@
+p {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    font-style: italic;
+}
+h1 {
+    text-align: center;
+    margin-right: 5px;
+    margin-top: -5px;
+    padding: 18px;
+    color:rgb(211, 144, 189);
+    background-color: rgb(192, 221, 194);
+    border-style: dashed;
+    border-color: rgb(143, 173, 145);
+    border-width: 2,5px;
+}
+
+.InformationBox {
+    margin-left: 50px;
+    margin-right: 50px;
+    display:inline-block;
+    background-color: rgb(192, 221, 194);
+    border-style: dashed;
+    border-color: rgb(143, 173, 145);
+    border-width: 2,5px;
+    margin-bottom: 20px;
+}
+p>b{
+    text-align: center;
+    background-color:rgb(211, 144, 189);
+    color: rgb(255, 255, 255);
+}
+
+
+.BoxPageStore1>a>button {
+    margin-left: 100px;
+    justify-content: center;
+}
+.BoxPageStore2>a>button {
+    margin-left: 100px;
+    justify-content: center;
+}
+
+.BoxPageStore3>a>button {
+    margin-left: 100px;
+    justify-content: center;
+}
+
+.BoxPageStore4>a>button {
+    margin-left: 100px;
+    justify-content: center;
+}
+.BoxPageStore5>a>button {
+    margin-left: 100px;
+    justify-content: center;
+}
+
+.BoxPageStore6>a>button {
+    margin-left: 100px;
+    justify-content: center;
+}
+
+.BoxPageStore7>a>button {
+    margin-left: 100px;
+    justify-content: center;
+}
+
+.BoxPageStore8>a>button {
+    margin-left: 100px;
+    justify-content: center;
+}
+
+.BoxPageStore9>a>button {
+    margin-left: 100px;
+    justify-content: center;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-right: 5px;
+    margin-top: -5px;
+    padding: 18px;
+    color:rgb(211, 144, 189);
+    background-color: rgb(192, 221, 194);
+    border-style: dashed;
+    border-color: rgb(143, 173, 145);
+    border-width: 2,5px;
+}
+
+.InsideBoxPageStore1>p {
+    text-align: left;
+    margin-left: 550px;
+}
+
+.InsideBoxPageStore2>p {
+    text-align: left;
+    margin-left: 550px;
+}
+
+.CatalogBox {
+    display:inline-block;
+    background-color: rgb(192, 221, 194);
+    border-style: dashed;
+    border-color: rgb(143, 173, 145);
+    border-width: 2,5px;
+    margin-bottom: 20px;
+    right: 50px;
+}
+
+.CatalogInformationBox1 {
+    display: inline-block;
+    background-color: rgb(192, 221, 194);
+    border-style: dashed;
+    border-color: rgb(143, 173, 145);
+    border-width: 2,5px;
+    margin-bottom: 20px;
+    text-align: center;
+    margin-left: 500px;
+    margin-right: 500px;
+    margin-bottom: 10px;
+}
+
+.InsideBoxPageStore1>p>b {
+    text-align: center;
+    color:rgb(97, 131, 99);
+    background-color: aliceblue;
+}
+
+.InsidePayBookStorePage1>h3 {
+    margin-top: -10px;
+    text-align: center;
+    font-size: 23px;
+    font-style: italic;
+}
+
+.InsidePayBookStorePage1>h3>b {
+    text-align: center;
+    color:rgb(97, 131, 99);
+    background-color: rgb(192, 221, 194);
+}
+
+.InsideBoxPageStore1>.FixingTextInInsideBoxPageStore1 {
+    margin-top: -15px;
+}
+
+
+.InsideBoxPageStore1>.FixingTextInInsideBoxPageStore1>.SpaceFixingTextInInsideBoxPageStore1>p {
+    margin: 45px;
+    margin-top: -20px;
+}
+.InsideBoxPageStore1>.FixingTextInInsideBoxPageStore1>.SpaceFixingTextInInsideBoxPageStore1>p>b {
+    margin: 40px;
+    margin-top: -30px;
+}
+
+.InsideBoxPageStore1>.FixingTextInInsideBoxPageStore1>.SpaceFixingTextInInsideBoxPageStore3>p {
+    margin: 45px;
+    margin-top: -20px;
+}
+.InsideBoxPageStore1>.FixingTextInInsideBoxPageStore1>.SpaceFixingTextInInsideBoxPageStore3>p>b {
+    margin: 40px;
+    margin-top: -30px;
+}
+
+.InsideBoxPageStore1>.LeftButtonBuyButtom1>a {
+    float: inline-end;
+    margin-top: -40px;
+    margin-right: 20px;
+    margin-bottom: -15px;
+}
+
+.InsideBoxPageStore1>.FixingTextInInsideBoxPageStore1>.FixingPayTextInInsideBoxPageStore1 {
+    margin-top: -20px;
+}
+
+.InsidePayBookStorePage1>.FillingForms1>ol>li {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    font-style: italic;
+}
+
+.InsidePayBookStorePage1>.FillingForms2>a {
+    text-align: center;
+}
+
+.PayedInformationBox1>h3 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    font-style: italic;
+    text-align: center;
+}
+
+.PayedInformationBox1>h3>b {
+    font-size: 23px;
+    background-color: rgb(211, 144, 189);
+}
+
+.InsidePayBookStorePage1>.FillingForms3>ol>li {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    font-style: italic;
+}
+
+.InsidePayBookStorePage1>.LeftButtonBuyButtom2>a {
+    float: inline-end;
+    margin-right: 20px;
+    margin-top: -30px;
+}
+
+.BoxPageStore1>.FixingNameOfBooks1>p {
+    text-align: center;
+    justify-items: center;
+    font-size: 24px;
+}
+
+.BoxPageStore2>.FixingNameOfBooks2>p {
+    text-align: center;
+    justify-items: center;
+    font-size: 24px;
+}
+
+.BoxPageStore3>.FixingNameOfBooks3>p {
+    text-align: center;
+    justify-items: center;
+    font-size: 24px;
+}
+
+.BoxPageStore4>.FixingNameOfBooks4>p {
+    text-align: center;
+    justify-items: center;
+    font-size: 24px;
+}
+
+.BoxPageStore4>.FixingNameOfBooks4>p {
+    text-align: center;
+    justify-items: center;
+    font-size: 24px;
+}
+
+.BoxPageStore5>.FixingNameOfBooks5>p {
+    text-align: center;
+    justify-items: center;
+    font-size: 24px;
+}
+
+.BoxPageStore6>.FixingNameOfBooks6>p {
+    text-align: center;
+    justify-items: center;
+    font-size: 24px;
+}
+
+.BoxPageStore7>.FixingNameOfBooks7>p {
+    text-align: center;
+    justify-items: center;
+    font-size: 24px;
+}
+
+.BoxPageStore8>.FixingNameOfBooks8>p {
+    text-align: center;
+    justify-items: center;
+    font-size: 24px;
+}
+
+.BoxPageStore9>.FixingNameOfBooks9>p {
+    text-align: center;
+    justify-items: center;
+    font-size: 24px;
+}
+
+.MultipleButtonsWithCatalogs1 {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.MultipleButtonsWithCatalogs2 {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.MultipleButtonsWithCatalogs3 {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
